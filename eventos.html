@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="noche">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eventos y asistencia - CIBIOGEN">
+  <title>Eventos — CIBIOGEN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/plataforma.css">
+  <script src="js/theme.js" defer></script>
+</head>
+<body>
+
+  <header class="cabecera">
+    <div class="cabecera-brand">
+      <a href="index.html">
+        <img src="img/logo_cibiogen.png" alt="Logo CIBIOGEN">
+        <h1>CIBIOGEN</h1>
+      </a>
+    </div>
+    <nav class="cabecera-nav" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="articulos.html">Artículos</a>
+      <a href="asesores.html">Asesores</a>
+      <a href="invest.html">Investigación</a>
+      <a href="eventos.html" aria-current="page">Eventos</a>
+    </nav>
+    <div class="cabecera-actions">
+      <a class="top-right-login" href="carnet.html">Mi carnet</a>
+    </div>
+  </header>
+
+  <main class="plat-main">
+    <div class="plat-head">
+      <h1>Eventos</h1>
+      <p>Consulta las actividades del centro y registra tu asistencia con tu código universitario. Cada evento detalla sus características y requisitos según el reglamento.</p>
+    </div>
+
+    <div class="plat-tabs">
+      <a href="carnet.html">Carnet</a>
+      <a href="eventos.html" aria-current="page">Eventos</a>
+      <a href="admin-eventos.html">Panel</a>
+    </div>
+
+    <div id="eventos-notice"></div>
+
+    <section class="panel panel--spaced">
+      <h2>Registrar mi asistencia</h2>
+      <form id="asistencia-form">
+        <div class="form-grid">
+          <div class="field">
+            <label for="evento-select">Evento</label>
+            <select id="evento-select" required>
+              <option value="">Cargando eventos…</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="asistencia-codigo">Código universitario</label>
+            <input id="asistencia-codigo" inputmode="numeric" maxlength="6" placeholder="Ej. 231234" required>
+          </div>
+        </div>
+        <div class="plat-actions">
+          <button type="submit" class="btn btn-primary">Registrar asistencia</button>
+          <a class="btn btn-ghost" href="carnet.html">Crear/editar mi carnet</a>
+        </div>
+      </form>
+    </section>
+
+    <section aria-labelledby="lista-eventos">
+      <h2 id="lista-eventos" class="plat-section-title">Próximos eventos</h2>
+      <div class="plat-grid" id="eventos-grid"></div>
+      <p id="eventos-vacio" class="notice" hidden>No hay eventos publicados todavía. El equipo del centro puede crearlos desde el Panel.</p>
+    </section>
+
+    <section class="plat-section" aria-labelledby="mis-asistencias">
+      <h2 id="mis-asistencias" class="plat-section-title">Mis asistencias</h2>
+      <div id="mis-asistencias-lista"></div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="site-footer">
+    <div class="site-footer-inner">
+      <div class="site-footer-section">
+        <h3>Quiénes somos</h3>
+        <p>CIBIOGEN — Centro de Investigación en Biotecnología y Genética de la Escuela Profesional de Biología de la UNSAAC.</p>
+      </div>
+      <div class="site-footer-section">
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="carnet.html">Carnet</a></li>
+          <li><a href="formulario/">Postular</a></li>
+        </ul>
+      </div>
+      <div class="site-footer-section">
+        <h3>Tienes preguntas</h3>
+        <ul class="contact-list">
+          <li>📍 Cusco, Perú</li>
+          <li><a href="https://www.facebook.com/cibiogen/" target="_blank" rel="noopener">Facebook CIBIOGEN</a></li>
+        </ul>
+      </div>
+      <div class="site-footer-section">
+        <h3>Equipo desarrollador</h3>
+        <div class="dev-list">
+          <a class="dev-card" href="https://github.com/SamBioArt" target="_blank" rel="noreferrer">
+            <img src="https://github.com/SamBioArt.png" alt="SamBioArt"><span>SamBioArt</span>
+          </a>
+          <a class="dev-card" href="https://github.com/K-Kr0en3n" target="_blank" rel="noreferrer">
+            <img src="https://github.com/K-Kr0en3n.png" alt="K-Kr0en3n"><span>K-Kr0en3n</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 CIBIOGEN • Centro de Investigación en Biotecnología y Genética UNSAAC</p>
+    </div>
+  </footer>
+
+  <script src="js/cibiogen-api.js"></script>
+  <script src="js/eventos.js"></script>
+</body>
+</html>

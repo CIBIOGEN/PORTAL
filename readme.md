@@ -5,18 +5,25 @@ Se despliega con GitHub Pages en `cibiogen.net.pe`.
 
 ## Estructura
 
-- `index.html` — portada (hero sináptico, carrusel de servicios, artículos, quiénes somos, asesores, libros, únete, auspiciadores)
+- `index.html` — portada (hero sináptico, carrusel de servicios, artículos, quiénes somos, libros, únete, asociados)
 - `articulos.html`, `asesores.html`, `invest.html` — secciones secundarias
-- `login.html` — carnet virtual / muro (guardado en localStorage)
+- `carnet.html` — carnet estudiantil con código QR (guarda en localStorage o en Apps Script)
+- `eventos.html` — lista de eventos y registro de asistencia
+- `admin-eventos.html` — panel para crear eventos y ver/exportar asistencia
+- `login.html` — redirección a `carnet.html` (se retiró el antiguo "login" falso por seguridad)
 - `formulario/` — formulario de postulación (desplegado en `cibiogen.net.pe/formulario`)
 - `css/theme.css` — define los 3 temas globales (noche / claro / contraste)
 - `css/main.css` — estilos base y componentes (usa variables de theme.css)
-- `css/login.css` — estilos propios de la página de login
+- `css/plataforma.css` — estilos de carnets, eventos y paneles
 - `js/theme.js` — botón flotante que cambia el tema (noche → claro → contraste) y lo guarda en localStorage
 - `js/carousel.js` — genera y anima el carrusel de servicios (drag + touch)
 - `js/synapse.js` — animación de conexiones sinápticas del hero
 - `js/slider.js` — slider automático de artículos
-- `js/login.js` — lógica del carnet virtual
+- `js/carnet.js` — genera el carnet y su QR
+- `js/eventos.js` — lista de eventos y registro de asistencia
+- `js/admin-eventos.js` — creación de eventos y exportación de asistencia
+- `js/cibiogen-api.js` — cliente de datos (modo local o Apps Script)
+- `apps-script/` — backend de carnets/eventos (Sheets + Drive) e instrucciones
 - `img/` — logo, fotos y recursos
 
 ## Temas globales

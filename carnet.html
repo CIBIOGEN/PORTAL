@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="noche">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Carnet estudiantil CIBIOGEN">
+  <title>Carnet — CIBIOGEN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/plataforma.css">
+  <script src="js/theme.js" defer></script>
+</head>
+<body>
+
+  <header class="cabecera">
+    <div class="cabecera-brand">
+      <a href="index.html">
+        <img src="img/logo_cibiogen.png" alt="Logo CIBIOGEN">
+        <h1>CIBIOGEN</h1>
+      </a>
+    </div>
+    <nav class="cabecera-nav" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="articulos.html">Artículos</a>
+      <a href="asesores.html">Asesores</a>
+      <a href="invest.html">Investigación</a>
+      <a href="eventos.html">Eventos</a>
+    </nav>
+    <div class="cabecera-actions">
+      <a class="top-right-login" href="carnet.html" aria-current="page">Mi carnet</a>
+    </div>
+  </header>
+
+  <main class="plat-main">
+    <div class="plat-head">
+      <h1>Carnet estudiantil</h1>
+      <p>Genera tu carnet de CIBIOGEN con código QR. Se guarda en este dispositivo y sirve para registrar tu asistencia a los eventos.</p>
+    </div>
+
+    <div class="plat-tabs">
+      <a href="carnet.html" aria-current="page">Carnet</a>
+      <a href="eventos.html">Eventos</a>
+      <a href="admin-eventos.html">Panel</a>
+    </div>
+
+    <div id="carnet-notice"></div>
+
+    <div class="carnet-layout">
+      <div>
+        <div class="carnet-card" id="carnet-card">
+          <div class="carnet-top">
+            <img src="img/logo_cibiogen.png" alt="CIBIOGEN">
+            <div class="carnet-brand">CIBIOGEN<small>Investigación · UNSAAC</small></div>
+          </div>
+          <div class="carnet-mid">
+            <img class="carnet-photo" id="carnet-photo" alt="Foto" src="img/logo_cibiogen.png">
+            <div class="carnet-data">
+              <h4 id="carnet-nombre">Nombre del estudiante</h4>
+              <div class="carnet-code" id="carnet-codigo">000000</div>
+              <p id="carnet-carrera">Carrera</p>
+              <p id="carnet-ciclo">Ciclo</p>
+            </div>
+          </div>
+          <div class="carnet-bottom">
+            <div class="carnet-note">Documento de identificación interna del centro de investigación.</div>
+            <div class="carnet-qr" id="carnet-qr"></div>
+          </div>
+        </div>
+        <div class="plat-actions">
+          <button type="button" class="btn btn-primary" id="btn-print">Imprimir</button>
+        </div>
+      </div>
+
+      <div class="panel carnet-form">
+        <h2>Datos del estudiante</h2>
+        <form id="carnet-form">
+          <div class="form-grid">
+            <div class="field">
+              <label for="codigo">Código universitario</label>
+              <input id="codigo" name="codigo" inputmode="numeric" maxlength="6" pattern="\d{6}" placeholder="Ej. 231234" required>
+            </div>
+            <div class="field">
+              <label for="nombres">Nombres</label>
+              <input id="nombres" name="nombres" placeholder="Nombres" required>
+            </div>
+            <div class="field">
+              <label for="apellidos">Apellidos</label>
+              <input id="apellidos" name="apellidos" placeholder="Apellidos" required>
+            </div>
+            <div class="field">
+              <label for="carrera">Carrera</label>
+              <input id="carrera" name="carrera" placeholder="Ej. Biología" required>
+            </div>
+            <div class="field">
+              <label for="ciclo">Ciclo / Semestre</label>
+              <input id="ciclo" name="ciclo" placeholder="Ej. VII">
+            </div>
+            <div class="field">
+              <label for="email">Correo (opcional)</label>
+              <input id="email" name="email" type="email" placeholder="tu@ejemplo.com">
+            </div>
+            <div class="field full">
+              <label for="foto">Foto (opcional)</label>
+              <input id="foto" name="foto" type="file" accept="image/*">
+            </div>
+          </div>
+          <div class="plat-actions">
+            <button type="submit" class="btn btn-primary">Guardar carnet</button>
+            <button type="button" class="btn btn-ghost" id="btn-share">Copiar enlace</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer id="contacto" class="site-footer">
+    <div class="site-footer-inner">
+      <div class="site-footer-section">
+        <h3>Quiénes somos</h3>
+        <p>CIBIOGEN — Centro de Investigación en Biotecnología y Genética de la Escuela Profesional de Biología de la UNSAAC.</p>
+      </div>
+      <div class="site-footer-section">
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="carnet.html">Carnet</a></li>
+          <li><a href="formulario/">Postular</a></li>
+        </ul>
+      </div>
+      <div class="site-footer-section">
+        <h3>Tienes preguntas</h3>
+        <ul class="contact-list">
+          <li>📍 Cusco, Perú</li>
+          <li><a href="https://www.facebook.com/cibiogen/" target="_blank" rel="noopener">Facebook CIBIOGEN</a></li>
+        </ul>
+      </div>
+      <div class="site-footer-section">
+        <h3>Equipo desarrollador</h3>
+        <div class="dev-list">
+          <a class="dev-card" href="https://github.com/SamBioArt" target="_blank" rel="noreferrer">
+            <img src="https://github.com/SamBioArt.png" alt="SamBioArt"><span>SamBioArt</span>
+          </a>
+          <a class="dev-card" href="https://github.com/K-Kr0en3n" target="_blank" rel="noreferrer">
+            <img src="https://github.com/K-Kr0en3n.png" alt="K-Kr0en3n"><span>K-Kr0en3n</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 CIBIOGEN • Centro de Investigación en Biotecnología y Genética UNSAAC</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/gh/davidshimjs/qrcodejs/qrcode.min.js"></script>
+  <script src="js/cibiogen-api.js"></script>
+  <script src="js/carnet.js"></script>
+</body>
+</html>

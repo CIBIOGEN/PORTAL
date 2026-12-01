@@ -526,6 +526,8 @@ img { max-width: 100%; }
 }
 .libros-cta:hover { transform: translateY(-3px); }
 
+.libros-intro { color: var(--text-lo); max-width: 760px; line-height: 1.6; margin: 0 0 12px; }
+
 .libros-grid { display: flex; gap: 12px; align-items: center; margin-top: 14px; padding: 0 6px 12px 6px; }
 .libro-item {
     display: block;
@@ -567,20 +569,6 @@ img { max-width: 100%; }
 .asesor h3 { font-family: var(--font-display); color: var(--text-hi); font-size: 1.15rem; }
 .asesor p { color: var(--text-lo); font-family: var(--font-body); line-height: 1.6; }
 .asesor:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
-
-.flecha { display: flex; justify-content: flex-end; padding: 4px 24px 12px; }
-.flecha a {
-    background: var(--btn-grad);
-    color: var(--text-hi);
-    font-family: var(--font-body);
-    font-weight: 600;
-    text-decoration: none;
-    padding: 10px 18px;
-    border-radius: 10px;
-    box-shadow: var(--shadow-card);
-    transition: background 0.2s ease, transform 0.2s ease;
-}
-.flecha a:hover { background: var(--cta-grad); transform: translateY(-2px); }
 
 /* --slider de artículos (portada) -- */
 .slider {

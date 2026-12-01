@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="noche">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Panel de eventos - CIBIOGEN">
+  <title>Panel de eventos — CIBIOGEN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/plataforma.css">
+  <script src="js/theme.js" defer></script>
+</head>
+<body>
+
+  <header class="cabecera">
+    <div class="cabecera-brand">
+      <a href="index.html">
+        <img src="img/logo_cibiogen.png" alt="Logo CIBIOGEN">
+        <h1>CIBIOGEN</h1>
+      </a>
+    </div>
+    <nav class="cabecera-nav" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="articulos.html">Artículos</a>
+      <a href="asesores.html">Asesores</a>
+      <a href="invest.html">Investigación</a>
+      <a href="eventos.html">Eventos</a>
+    </nav>
+    <div class="cabecera-actions">
+      <a class="top-right-login" href="carnet.html">Mi carnet</a>
+    </div>
+  </header>
+
+  <main class="plat-main">
+    <div class="plat-head">
+      <h1>Panel de eventos</h1>
+      <p>Crea eventos con sus características, revisa la asistencia registrada y expórtala. Sin login en modo local; en modo servidor usa el token de administrador.</p>
+    </div>
+
+    <div class="plat-tabs">
+      <a href="carnet.html">Carnet</a>
+      <a href="eventos.html">Eventos</a>
+      <a href="admin-eventos.html" aria-current="page">Panel</a>
+    </div>
+
+    <div id="panel-notice"></div>
+
+    <section class="panel panel--spaced">
+      <h2>Crear evento</h2>
+      <form id="evento-form">
+        <div class="form-grid">
+          <div class="field full">
+            <label for="ev-nombre">Nombre del evento</label>
+            <input id="ev-nombre" required placeholder="Ej. Taller de extracción de ADN">
+          </div>
+          <div class="field">
+            <label for="ev-tipo">Tipo</label>
+            <select id="ev-tipo">
+              <option>Charla</option>
+              <option>Taller</option>
+              <option>Seminario</option>
+              <option>Concurso</option>
+              <option>Feria</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ev-fecha">Fecha</label>
+            <input id="ev-fecha" type="date">
+          </div>
+          <div class="field">
+            <label for="ev-hora">Hora</label>
+            <input id="ev-hora" type="time">
+          </div>
+          <div class="field">
+            <label for="ev-lugar">Lugar</label>
+            <input id="ev-lugar" placeholder="Ej. Auditorio C-321">
+          </div>
+          <div class="field">
+            <label for="ev-cupo">Cupo (0 = libre)</label>
+            <input id="ev-cupo" type="number" min="0" value="0">
+          </div>
+          <div class="field">
+            <label for="ev-reglamento">Enlace al reglamento (opcional)</label>
+            <input id="ev-reglamento" type="url" placeholder="https://…">
+          </div>
+          <div class="field full">
+            <label for="ev-descripcion">Descripción</label>
+            <textarea id="ev-descripcion" placeholder="De qué trata el evento"></textarea>
+          </div>
+          <div class="field full">
+            <label for="ev-requisitos">Requisitos / características</label>
+            <textarea id="ev-requisitos" placeholder="Ej. Ser miembro activo, traer mandil, etc."></textarea>
+          </div>
+        </div>
+        <div class="plat-actions">
+          <button type="submit" class="btn btn-primary">Publicar evento</button>
+          <button type="button" class="btn btn-ghost" id="btn-token">Configurar token</button>
+        </div>
+      </form>
+    </section>
+
+    <section aria-labelledby="admin-lista">
+      <h2 id="admin-lista" class="plat-section-title">Eventos publicados</h2>
+      <div id="admin-eventos"></div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="site-footer">
+    <div class="site-footer-inner">
+      <div class="site-footer-section">
+        <h3>Quiénes somos</h3>
+        <p>CIBIOGEN — Centro de Investigación en Biotecnología y Genética de la Escuela Profesional de Biología de la UNSAAC.</p>
+      </div>
+      <div class="site-footer-section">
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="carnet.html">Carnet</a></li>
+          <li><a href="admin.html">Panel de imágenes</a></li>
+        </ul>
+      </div>
+      <div class="site-footer-section">
+        <h3>Tienes preguntas</h3>
+        <ul class="contact-list">
+          <li>📍 Cusco, Perú</li>
+          <li><a href="https://www.facebook.com/cibiogen/" target="_blank" rel="noopener">Facebook CIBIOGEN</a></li>
+        </ul>
+      </div>
+      <div class="site-footer-section">
+        <h3>Equipo desarrollador</h3>
+        <div class="dev-list">
+          <a class="dev-card" href="https://github.com/SamBioArt" target="_blank" rel="noreferrer">
+            <img src="https://github.com/SamBioArt.png" alt="SamBioArt"><span>SamBioArt</span>
+          </a>
+          <a class="dev-card" href="https://github.com/K-Kr0en3n" target="_blank" rel="noreferrer">
+            <img src="https://github.com/K-Kr0en3n.png" alt="K-Kr0en3n"><span>K-Kr0en3n</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 CIBIOGEN • Centro de Investigación en Biotecnología y Genética UNSAAC</p>
+    </div>
+  </footer>
+
+  <script src="js/cibiogen-api.js"></script>
+  <script src="js/admin-eventos.js"></script>
+</body>
+</html>
