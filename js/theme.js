@@ -1,9 +1,9 @@
-// js/theme.js — selector global de tema (noche / claro / contraste)
+// js/theme.js — selector global de tema (noche / día)
 (() => {
     const THEME_KEY = 'cibiogen-theme';
-    const THEMES = ['noche', 'claro', 'contraste'];
-    const LABELS = { noche: '🌙', claro: '☀️', contraste: '🌗' };
-    const NAMES = { noche: 'Noche', claro: 'Claro', contraste: 'Contraste' };
+    const THEMES = ['noche', 'claro'];
+    const LABELS = { noche: '🌙', claro: '☀️' };
+    const NAMES = { noche: 'Noche', claro: 'Día' };
 
     function current() {
         const saved = localStorage.getItem(THEME_KEY);
@@ -41,6 +41,7 @@
 
     function render(btn, theme) {
         btn.innerHTML = `${LABELS[theme]} <span>${NAMES[theme]}</span>`;
+        btn.setAttribute('aria-label', `Tema ${NAMES[theme]}. Cambiar a ${NAMES[next(theme)]}`);
     }
 
     apply(current());

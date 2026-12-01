@@ -12,10 +12,10 @@ Se despliega con GitHub Pages en `cibiogen.net.pe`.
 - `admin-eventos.html` — panel para crear eventos y ver/exportar asistencia
 - `login.html` — redirección a `carnet.html` (se retiró el antiguo "login" falso por seguridad)
 - `formulario/` — formulario de postulación (desplegado en `cibiogen.net.pe/formulario`)
-- `css/theme.css` — define los 3 temas globales (noche / claro / contraste)
+- `css/theme.css` — define los 2 temas globales (noche / día)
 - `css/main.css` — estilos base y componentes (usa variables de theme.css)
 - `css/plataforma.css` — estilos de carnets, eventos y paneles
-- `js/theme.js` — botón flotante que cambia el tema (noche → claro → contraste) y lo guarda en localStorage
+- `js/theme.js` — botón que alterna el tema (noche ↔ día) y lo guarda en localStorage
 - `js/carousel.js` — genera y anima el carrusel de servicios (drag + touch)
 - `js/synapse.js` — animación de conexiones sinápticas del hero
 - `js/slider.js` — slider automático de artículos

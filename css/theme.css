@@ -1,7 +1,7 @@
 /* ============================================================
-   theme.css — 3 estilos globales (noche / claro / contraste)
+   theme.css — 2 estilos globales (noche / día)
    Se cambian con un botón (js/theme.js) colocando
-   <html data-theme="noche|claro|contraste">
+   <html data-theme="noche|claro">
    ============================================================ */
 
 :root,
@@ -106,43 +106,3 @@
     --input-border: rgba(27, 36, 64, 0.16);
 }
 
-:root[data-theme="contraste"] {
-    --bg-body: #000000;
-
-    --text-hi: #ffffff;
-    --text-lo: rgba(255, 255, 255, 0.8);
-
-    --surface-a: rgba(255, 255, 255, 0.09);
-    --surface-b: rgba(255, 255, 255, 0.05);
-    --surface-c: rgba(255, 255, 255, 0.13);
-    --surface-glass: rgba(0, 0, 0, 0.7);
-
-    --line: rgba(255, 255, 255, 0.45);
-    --line-soft: rgba(255, 255, 255, 0.18);
-    --card-border: rgba(255, 255, 255, 0.22);
-    --ring: #ffffff;
-
-    --accent-1: #7df9ff;
-    --accent-2: #d6f9ff;
-    --accent-3: #c8b6ff;
-    --accent-4: #7df9ff;
-    --cta-grad: linear-gradient(90deg, var(--accent-4), var(--accent-3));
-    --btn-grad: linear-gradient(180deg, rgba(125, 249, 255, 0.22), rgba(125, 249, 255, 0.1));
-    --accent-border: rgba(125, 249, 255, 0.7);
-    --accent-tint: rgba(125, 249, 255, 0.14);
-
-    --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.8);
-    --shadow-hover: 0 20px 44px rgba(0, 0, 0, 0.9);
-    --glow-soft: rgba(125, 249, 255, 0.45);
-    --glow-faint: rgba(125, 249, 255, 0.18);
-
-    --fade-bottom: transparent;
-    --fade-top: linear-gradient(to bottom, rgba(255, 255, 255, 0.06), transparent);
-
-    --text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
-
-    --logo-halo: rgba(125, 249, 255, 0.3);
-
-    --input-bg: rgba(255, 255, 255, 0.1);
-    --input-border: rgba(255, 255, 255, 0.4);
-}
