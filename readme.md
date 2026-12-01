@@ -9,6 +9,7 @@ Se despliega con GitHub Pages en `cibiogen.net.pe`.
 - `articulos.html`, `asesores.html`, `invest.html` — secciones secundarias
 - `carnet.html` — carnet estudiantil con código QR (guarda en localStorage o en Apps Script)
 - `eventos.html` — lista de eventos y registro de asistencia
+- `admin.html` — panel para subir y quitar las imágenes del slider de la portada
 - `admin-eventos.html` — panel para crear eventos y ver/exportar asistencia
 - `login.html` — redirección a `carnet.html` (se retiró el antiguo "login" falso por seguridad)
 - `formulario/` — formulario de postulación (desplegado en `cibiogen.net.pe/formulario`)
@@ -25,6 +26,15 @@ Se despliega con GitHub Pages en `cibiogen.net.pe`.
 - `js/cibiogen-api.js` — cliente de datos (modo local o Apps Script)
 - `apps-script/` — backend de carnets/eventos (Sheets + Drive) e instrucciones
 - `img/` — logo, fotos y recursos
+
+## Funcionalidades
+
+- Carnet estudiantil con código QR y copia de enlace.
+- Eventos con requisitos, cupo y reglamento.
+- Registro de asistencia por evento con código de 6 dígitos.
+- Panel para crear eventos, ver asistencia y exportar CSV.
+- Gestor de imágenes del slider de la portada.
+- **Flyers del centro (próximamente):** el gestor guardará los flyers del centro para administrarlos y publicarlos.
 
 ## Temas globales
 

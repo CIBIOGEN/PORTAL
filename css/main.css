@@ -722,15 +722,15 @@ img { max-width: 100%; }
 
 .asociado {
     display: grid;
-    grid-template-columns: 180px 1fr;
+    grid-template-columns: 120px 1fr;
     align-items: center;
-    gap: 28px;
-    max-width: 860px;
+    gap: 22px;
+    max-width: 780px;
     width: 100%;
     background: var(--surface-a);
     border: 1px solid var(--line);
-    border-radius: 16px;
-    padding: 32px;
+    border-radius: 14px;
+    padding: 24px 28px;
     transition: border-color 0.25s ease;
 }
 
@@ -746,8 +746,8 @@ img { max-width: 100%; }
 
 /* el logo se apoya directo en la tarjeta, sin marco */
 .asociado-logo {
-    width: 180px;
-    height: 180px;
+    width: 120px;
+    height: 120px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -763,13 +763,13 @@ img { max-width: 100%; }
 
 .asociado-body {
     border-left: 1px solid var(--line-soft);
-    padding-left: 28px;
+    padding-left: 22px;
 }
 
 .asociado-body h3 {
     font-family: var(--font-display);
     color: var(--text-hi);
-    font-size: 1.35rem;
+    font-size: 1.2rem;
     font-weight: 600;
     margin: 0 0 4px;
 }
@@ -777,26 +777,19 @@ img { max-width: 100%; }
 .asociado-role {
     display: block;
     font-family: var(--font-display);
-    font-size: 0.78rem;
+    font-size: 0.72rem;
     font-weight: 600;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--accent-1);
-    margin-bottom: 12px;
-}
-
-.asociado-body p {
-    color: var(--text-lo);
-    font-family: var(--font-body);
-    line-height: 1.65;
-    margin: 0;
+    margin-bottom: 8px;
 }
 
 /* datos como texto, sin cajas */
 .asociado .card-meta {
     display: grid;
     gap: 4px;
-    margin: 14px 0 0;
+    margin: 10px 0 0;
 }
 
 .asociado .meta-item {
@@ -804,7 +797,7 @@ img { max-width: 100%; }
     border: 0;
     padding: 0;
     border-radius: 0;
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     font-weight: 400;
     color: var(--text-lo);
 }
@@ -818,8 +811,8 @@ img { max-width: 100%; }
 .asociado-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px 20px;
-    margin-top: 18px;
+    gap: 6px 18px;
+    margin-top: 12px;
 }
 
 .asociado-links a {
@@ -851,7 +844,7 @@ img { max-width: 100%; }
     }
     .asociado .card-meta { justify-items: center; }
     .asociado-links { justify-content: center; }
-    .asociado-logo { width: 140px; height: 140px; }
+    .asociado-logo { width: 96px; height: 96px; }
     .asociado-body {
         border-left: 0;
         padding-left: 0;
@@ -875,6 +868,64 @@ img { max-width: 100%; }
     color: var(--text-lo);
     line-height: 1.6;
     margin-bottom: 20px;
+}
+
+.admin-features {
+    background: var(--surface-a);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 20px;
+}
+
+.admin-features h3 {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-hi);
+    margin: 0 0 10px;
+}
+
+.admin-features ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 8px;
+}
+
+.admin-features li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    color: var(--text-lo);
+    font-size: 0.92rem;
+}
+
+.admin-feature-name {
+    color: var(--text-hi);
+    font-weight: 500;
+}
+
+.admin-feature-state {
+    color: var(--accent-1);
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+}
+
+.admin-feature-state--pending {
+    color: var(--text-lo);
+}
+
+.admin-features-note {
+    margin: 10px 0 0;
+    color: var(--text-lo);
+    font-size: 0.86rem;
+    line-height: 1.5;
 }
 
 .admin-toolbar {
